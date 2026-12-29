@@ -11,9 +11,17 @@
 
 ## About
 
-I'm a robotics engineer focused on solving real-world deployment problems. Physical AI is advancing fast, but almost none of it reaches a real factory floor. The gap between a model that works in simulation and a robot that works in production is where I work: VLA models, world models, SLAM and navigation. I lead solutions engineering at Neuracore and founded [ARTHÉ](https://www.linkedin.com/company/arthe/), an open-source robotics community.
+**Physical AI is advancing fast, but almost none of it reaches a real factory floor.** That gap is where I work: taking models that succeed in simulation and making robots that succeed in production.
 
-No hype: I publish the results, [including where the robot fails](https://github.com/pgeedh/yolo-act#where-the-robot-fails).
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>Robot learning</b><br/><sub>VLA models, world models and imitation learning</sub></td>
+    <td width="33%" valign="top"><b>Autonomy</b><br/><sub>Perception, SLAM and navigation</sub></td>
+    <td width="33%" valign="top"><b>Deployment</b><br/><sub>Sim-to-real and debugging on real hardware</sub></td>
+  </tr>
+</table>
+
+Today I lead solutions engineering at Neuracore, and I founded ARTHÉ, an open-source robotics community. No hype: I publish the results, [including where the robot fails](https://github.com/pgeedh/yolo-act#where-the-robot-fails).
 
 <div align="center">
   <table>
@@ -94,7 +102,7 @@ Recent issues of [**Physical I/O**](https://pruthvigeedh.substack.com), my robot
 ## Play
 
 <div align="center">
-  <a href="https://mujoco-playground-alpha.vercel.app"><img src="assets/play-humanoid.svg" width="100%" alt="Can you operate robots? 3 missions, 3 tasks: a nuclear plant leak with a humanoid, a biohazard lab with two Franka arms, a Mars sample return with a Husky rover. Click to play."/></a>
+  <a href="https://mujoco-playground-alpha.vercel.app"><img src="assets/play-humanoid.svg" width="100%" alt="Can you operate robots? Three missions: a nuclear leak with a Unitree G1 humanoid, a biohazard lab with two Franka arms, and a Mars sample return with a Husky rover. Click to play."/></a>
   <sub><a href="https://github.com/pgeedh/mujoco-playground">Source code</a></sub>
 </div>
 
