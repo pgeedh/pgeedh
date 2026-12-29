@@ -45,9 +45,9 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/pgeedh/GeminiRobotics-InsightHub"><img src="assets/previews/gemini.webp" width="100%" alt="A humanoid robot using a dexterous hand"/></a>
-      <h3><a href="https://github.com/pgeedh/GeminiRobotics-InsightHub">Gemini Playbook</a> &nbsp;<a href="https://github.com/google-deepmind/gemini-robotics-sdk"><img src="https://img.shields.io/badge/_-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="20" alt="Gemini Robotics" title="Gemini Robotics"/></a> <a href="https://github.com/ros2/ros2"><img src="https://img.shields.io/badge/_-22314E?style=flat-square&logo=ros&logoColor=white" height="20" alt="ROS 2" title="ROS 2"/></a></h3>
-      A developer cookbook for Gemini Robotics: 31 prompt cards, a ROS 2 bridge and official benchmarks.
+      <a href="https://github.com/pgeedh/Awesome-Umi"><img src="assets/previews/awesome-umi.webp" width="100%" alt="Handheld UMI grippers fold a cloth, then two robot arms repeat it"/></a>
+      <h3><a href="https://github.com/pgeedh/Awesome-Umi">Awesome-UMI</a> &nbsp;<a href="https://github.com/sindresorhus/awesome"><img src="https://img.shields.io/badge/_-FC60A8?style=flat-square&logo=awesomelists&logoColor=white" height="20" alt="Awesome list" title="Awesome list"/></a> <a href="https://github.com/huggingface/datasets"><img src="https://img.shields.io/badge/_-8A6D00?style=flat-square&logo=huggingface&logoColor=white" height="20" alt="Hugging Face datasets" title="Hugging Face datasets"/></a></h3>
+      A free, open collection of UMI grippers, gloves and wearables, with datasets and code. <a href="https://awesome-umi.vercel.app">Browse the site</a>.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/pgeedh/yolo-act"><img src="assets/previews/yolo-act.webp" width="100%" alt="Two simulated robot arms handing over a cube"/></a>
@@ -75,7 +75,7 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
 
 | Project | What it does | Links |
 |---|---|---|
-| [**Awesome-UMI**](https://github.com/pgeedh/Awesome-Umi) | A free, open collection of UMI grippers, gloves and wearables, with their datasets and code | [Code](https://github.com/pgeedh/Awesome-Umi) · [Site](https://awesome-umi.vercel.app) |
+| [**Gemini Robotics Playbook**](https://github.com/pgeedh/GeminiRobotics-InsightHub) | A developer cookbook for Gemini Robotics: 31 prompt cards, a ROS 2 bridge and official benchmarks | [Code](https://github.com/pgeedh/GeminiRobotics-InsightHub) |
 | [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper for other robot arms (Robotiq Hand-E, OpenArm) | [Code](https://github.com/pgeedh/Open-ENPIRE-Gripper) |
 | [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops | [Code](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) |
 | [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions | [Code](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) |
