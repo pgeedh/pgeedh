@@ -22,7 +22,7 @@
 
 I'm a robotics and physical AI engineer in London, focused on solving real-world deployment problems. Physical AI is advancing fast, but almost none of it reaches a real factory floor. The gap between a model that works in simulation and a robot that works in production is where I work: VLA models, world models, imitation learning, perception, SLAM and navigation. I lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community.
 
-No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvigeedh), [including where the robot fails](https://github.com/pgeedh/yolo-act#where-the-robot-fails), and write [Physical I/O](https://pruthvigeedh.substack.com), a robotics newsletter.
+No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvigeedh) and write [Physical I/O](https://pruthvigeedh.substack.com), a robotics newsletter.
 
 <div align="center">
   <a href="https://mujoco-playground-alpha.vercel.app"><img src="assets/play-humanoid.svg" width="100%" alt="Can you operate robots? Three missions: a nuclear leak with a Unitree G1 humanoid, a biohazard lab with two Franka arms, and a Mars sample return with a Husky rover. Click to play."/></a>
