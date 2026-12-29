@@ -33,11 +33,13 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://tadashi.pruthvigeedh.com"><img src="assets/previews/tadashi.webp" width="100%" alt="Tadashi home page with animated robots and a question being typed"/></a>
       <h3><a href="https://tadashi.pruthvigeedh.com">Tadashi</a></h3>
       <sub><b>Research tooling · LaTeX · AI</b></sub><br/><br/>
       The research operating system for robotics. Find new papers from arXiv, ask any paper a question and get cited answers, organise your reading list, and write your own in a LaTeX editor with inline AI commands. The hero art on this profile is Tadashi's own home-page robots.
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/pgeedh/OpenVelo"><img src="assets/previews/openvelo.webp" width="100%" alt="A cyclist pedalling beside OpenVelo's joint and back-shape charts"/></a>
       <h3><a href="https://github.com/pgeedh/OpenVelo">OpenVelo</a></h3>
       <sub><b>MediaPipe · RTMPose · computer vision</b></sub><br/><br/>
       Open-source bike fitting from a 30-second phone video. It tracks your joints through every pedal stroke and returns measured angles with confidence ranges and a ranked plan for saddle, reach and bars. Free, private and fully offline.
@@ -45,41 +47,21 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/pgeedh/GeminiRobotics-InsightHub"><img src="assets/previews/gemini.webp" width="100%" alt="A humanoid robot manipulating objects with a dexterous hand"/></a>
       <h3><a href="https://github.com/pgeedh/GeminiRobotics-InsightHub">Gemini Robotics Playbook</a></h3>
       <sub><b>Gemini Robotics ER 2.0 · VLA 2.0 · ROS 2</b></sub><br/><br/>
       A developer cookbook for Google DeepMind's Gemini Robotics: 31 prompt cards for spatial grounding, grasping, motion planning and safety, a ROS 2 bridge, and the official benchmarks. Translated into 4 languages.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/huggingface/lerobot/pulls?q=author%3Apgeedh">LeRobot contributions</a></h3>
-      <sub><b>Hugging Face · PyTorch · robot learning</b></sub><br/><br/>
-      Two merged fixes to Hugging Face's LeRobot evaluation pipeline (<a href="https://github.com/huggingface/lerobot/pull/4538">#4538</a>, <a href="https://github.com/huggingface/lerobot/pull/5736">#5736</a>): recorded datasets persist across batched evals, and no empty datasets are created. Provenance metadata for eval results is in review.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+      <a href="https://github.com/pgeedh/yolo-act"><img src="assets/previews/yolo-act.webp" width="100%" alt="Two simulated robot arms handing over a cube"/></a>
       <h3><a href="https://github.com/pgeedh/yolo-act">YOLO-Act</a></h3>
       <sub><b>YOLO26 · imitation learning · MuJoCo</b></sub><br/><br/>
       A pretrained object detector retrained to control two robot arms. 74% success over 500 simulated episodes with 13.5M parameters, against 83% for LeRobot's 51.6M ACT. Open weights and code.
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pgeedh/Awesome-Umi">Awesome-UMI</a></h3>
-      <sub><b>UMI · handheld grippers · robot data</b></sub><br/><br/>
-      A free, open collection of UMI grippers, gloves and wearables for collecting robot training data, with their datasets and code.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pgeedh/Open-ENPIRE-Gripper">Open-ENPIRE-Gripper</a></h3>
-      <sub><b>Robot hardware · compliant grippers</b></sub><br/><br/>
-      An open design of NVIDIA's ENPIRE compliant gripper, adapted to other robot arms such as the Robotiq Hand-E and OpenArm.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pgeedh/WorldLab-RoboticsExamples">WorldLab Robotics Examples</a></h3>
-      <sub><b>World Labs Atlas · MuJoCo · AMD GPUs</b></sub><br/><br/>
-      Realistic 3D scenes for robot simulation, generated from text and ready for physics. <a href="https://pgeedh.github.io/WorldLab-RoboticsExamples/viewer/">Explore them in 3D</a>.
-    </td>
   </tr>
 </table>
+
+**Open source:** two fixes merged into [Hugging Face LeRobot](https://github.com/huggingface/lerobot/pulls?q=author%3Apgeedh) ([#4538](https://github.com/huggingface/lerobot/pull/4538), [#5736](https://github.com/huggingface/lerobot/pull/5736)), with provenance metadata for eval results in review.
 
 <details>
 <summary><b>More projects</b></summary>
@@ -87,6 +69,9 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
 
 | Project | What it does |
 |---|---|
+| [**Awesome-UMI**](https://github.com/pgeedh/Awesome-Umi) | A free, open collection of UMI grippers, gloves and wearables, with their datasets and code |
+| [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper for other robot arms (Robotiq Hand-E, OpenArm) |
+| [**WorldLab Robotics Examples**](https://github.com/pgeedh/WorldLab-RoboticsExamples) | Realistic 3D scenes for robot simulation, generated from text |
 | [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops |
 | [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions |
 | [**mujoco-playground**](https://github.com/pgeedh/mujoco-playground) | Play three robots in the browser: G1 humanoid, bimanual Franka stacking and a Husky on Mars, scored like a benchmark |
