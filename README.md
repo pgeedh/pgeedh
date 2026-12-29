@@ -73,14 +73,14 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
 <summary><b>More projects</b></summary>
 <br/>
 
-| Project | What it does |
-|---|---|
-| [**Awesome-UMI**](https://github.com/pgeedh/Awesome-Umi) | A free, open collection of UMI grippers, gloves and wearables, with their datasets and code |
-| [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper for other robot arms (Robotiq Hand-E, OpenArm) |
-| [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops |
-| [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions |
-| [**mujoco-playground**](https://github.com/pgeedh/mujoco-playground) | Play three robots in the browser: G1 humanoid, bimanual Franka stacking and a Husky on Mars, scored like a benchmark |
-| [**UPenn Robotics Specialization**](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) | Aerial robotics, perception, estimation, planning and mobility coursework |
+| Project | What it does | Links |
+|---|---|---|
+| [**Awesome-UMI**](https://github.com/pgeedh/Awesome-Umi) | A free, open collection of UMI grippers, gloves and wearables, with their datasets and code | [Code](https://github.com/pgeedh/Awesome-Umi) · [Site](https://awesome-umi.vercel.app) |
+| [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper for other robot arms (Robotiq Hand-E, OpenArm) | [Code](https://github.com/pgeedh/Open-ENPIRE-Gripper) |
+| [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops | [Code](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) |
+| [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions | [Code](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) |
+| [**mujoco-playground**](https://github.com/pgeedh/mujoco-playground) | Play three robots in the browser: G1 humanoid, bimanual Franka stacking and a Husky on Mars, scored like a benchmark | [Code](https://github.com/pgeedh/mujoco-playground) · [Play](https://mujoco-playground-alpha.vercel.app) |
+| [**UPenn Robotics Specialization**](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) | Aerial robotics, perception, estimation, planning and mobility coursework | [Code](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) |
 
 </details>
 
