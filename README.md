@@ -101,6 +101,6 @@ No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvig
 Research collaboration, talks and partnerships, or a mentoring call.
 
 <div align="center">
-  <a href="https://topmate.io/pruthvi_geedh/1217335?utm_source=public_profile&utm_campaign=pruthvi_geedh"><img src="https://img.shields.io/badge/BOOK_A_CALL-0A0A0A?style=for-the-badge&logo=googlemeet&logoColor=white" height="38" alt="Book a call"/></a>
+  <a href="https://topmate.io/pruthvi_geedh/2411841"><img src="https://img.shields.io/badge/BOOK_A_CALL-0A0A0A?style=for-the-badge&logo=googlemeet&logoColor=white" height="38" alt="Book a call"/></a>
   <a href="mailto:geedhpruthvi@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" height="38" alt="Email me"/></a>
 </div>
