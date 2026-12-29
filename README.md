@@ -20,16 +20,12 @@
 
 ## About
 
-I'm a robotics engineer focused on solving real-world deployment problems. Physical AI is advancing fast, but almost none of it reaches a real factory floor. The gap between a model that works in simulation and a robot that works in production is where I work: VLA models, world models, SLAM and navigation. I lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community.
+I'm a robotics and physical AI engineer in London, focused on solving real-world deployment problems. Physical AI is advancing fast, but almost none of it reaches a real factory floor. The gap between a model that works in simulation and a robot that works in production is where I work: VLA models, world models, imitation learning, perception, SLAM and navigation. I lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community.
 
-No hype: real deployments, real failures, and what I learned fixing them.
-
-<div align="center">
-  <a href="https://www.linkedin.com/company/arthe/"><img src="https://img.shields.io/badge/JOIN_ARTH%C3%89_ON_LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="Join ARTHÉ on LinkedIn"/></a>
-</div>
+No hype: I publish the results on [my LinkedIn](https://linkedin.com/in/pruthvigeedh) and write [Physical I/O](https://pruthvigeedh.substack.com), a robotics newsletter.
 
 <div align="center">
-  <a href="https://mujoco-playground-alpha.vercel.app"><img src="assets/play-humanoid.svg" width="100%" alt="Can you operate robots? 3 missions, 3 tasks: a nuclear plant leak with a humanoid, a biohazard lab with two Franka arms, a Mars sample return with a Husky rover. Click to play."/></a>
+  <a href="https://mujoco-playground-alpha.vercel.app"><img src="assets/play-humanoid.svg" width="100%" alt="Can you operate robots? Three missions: a nuclear leak with a Unitree G1 humanoid, a biohazard lab with two Franka arms, and a Mars sample return with a Husky rover. Click to play."/></a>
 </div>
 
 ## Highlights
@@ -37,26 +33,38 @@ No hype: real deployments, real failures, and what I learned fixing them.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://tadashi.pruthvigeedh.com">Tadashi</a></h3>
-      <sub><b>Research tooling · LaTeX · AI</b></sub><br/><br/>
-      The research operating system for robotics. Find new papers from arXiv, ask any paper a question and get cited answers, organise your reading list, and write your own in a LaTeX editor with inline AI commands. The hero art on this profile is Tadashi's own home-page robots.
+      <a href="https://tadashi.pruthvigeedh.com"><img src="assets/previews/tadashi.webp" width="100%" alt="Tadashi home page with animated robots"/></a>
+      <h3><a href="https://tadashi.pruthvigeedh.com">Tadashi</a> &nbsp;<a href="https://github.com/latex3/latex2e"><img src="https://img.shields.io/badge/_-008080?style=flat-square&logo=latex&logoColor=white" height="20" alt="LaTeX" title="LaTeX"/></a> <a href="https://github.com/arXiv"><img src="https://img.shields.io/badge/_-B31B1B?style=flat-square&logo=arxiv&logoColor=white" height="20" alt="arXiv" title="arXiv"/></a></h3>
+      The research operating system for robotics: find arXiv papers, get cited answers and write in LaTeX with AI.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pgeedh/OpenVelo">OpenVelo</a></h3>
-      <sub><b>MediaPipe · RTMPose · computer vision</b></sub><br/><br/>
-      Open-source bike fitting from a 30-second phone video. It tracks your joints through every pedal stroke and returns measured angles with confidence ranges and a ranked plan for saddle, reach and bars. Free, private and fully offline.
+      <a href="https://github.com/pgeedh/OpenVelo"><img src="assets/previews/openvelo.webp" width="100%" alt="A cyclist pedalling beside OpenVelo's charts"/></a>
+      <h3><a href="https://github.com/pgeedh/OpenVelo">OpenVelo</a> &nbsp;<a href="https://github.com/python/cpython"><img src="https://img.shields.io/badge/_-3776AB?style=flat-square&logo=python&logoColor=white" height="20" alt="Python" title="Python"/></a> <a href="https://github.com/google-ai-edge/mediapipe"><img src="https://img.shields.io/badge/_-0097A7?style=flat-square&logo=mediapipe&logoColor=white" height="20" alt="MediaPipe" title="MediaPipe"/></a></h3>
+      Open-source bike fitting from a 30-second phone video, with joint angles and a fit plan. Runs offline.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pgeedh/GeminiRobotics-InsightHub">Gemini Robotics Playbook</a></h3>
-      <sub><b>Gemini Robotics ER 2.0 · VLA 2.0 · ROS 2</b></sub><br/><br/>
-      A developer cookbook for Google DeepMind's Gemini Robotics: 31 prompt cards for spatial grounding, grasping, motion planning and safety, a ROS 2 bridge, and the official benchmarks. Translated into 4 languages.
+      <a href="https://github.com/pgeedh/GeminiRobotics-InsightHub"><img src="assets/previews/gemini.webp" width="100%" alt="A humanoid robot using a dexterous hand"/></a>
+      <h3><a href="https://github.com/pgeedh/GeminiRobotics-InsightHub">Gemini Playbook</a> &nbsp;<a href="https://github.com/google-deepmind/gemini-robotics-sdk"><img src="https://img.shields.io/badge/_-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="20" alt="Gemini Robotics" title="Gemini Robotics"/></a> <a href="https://github.com/ros2/ros2"><img src="https://img.shields.io/badge/_-22314E?style=flat-square&logo=ros&logoColor=white" height="20" alt="ROS 2" title="ROS 2"/></a></h3>
+      A developer cookbook for Gemini Robotics: 31 prompt cards, a ROS 2 bridge and official benchmarks.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/huggingface/lerobot/pulls?q=author%3Apgeedh">LeRobot contributions</a></h3>
-      <sub><b>Hugging Face · PyTorch · robot learning</b></sub><br/><br/>
-      Open pull requests to Hugging Face's LeRobot evaluation pipeline: persisting recorded datasets across batched evals and adding provenance metadata to eval results. Also contributing fixes to VLA-Adapter.
+      <a href="https://github.com/pgeedh/yolo-act"><img src="assets/previews/yolo-act.webp" width="100%" alt="Two simulated robot arms handing over a cube"/></a>
+      <h3><a href="https://github.com/pgeedh/yolo-act">YOLO-Act</a> &nbsp;<a href="https://github.com/ultralytics/ultralytics"><img src="https://img.shields.io/badge/_-111F68?style=flat-square&logo=ultralytics&logoColor=white" height="20" alt="Ultralytics YOLO26" title="Ultralytics YOLO26"/></a> <a href="https://github.com/pytorch/pytorch"><img src="https://img.shields.io/badge/_-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="20" alt="PyTorch" title="PyTorch"/></a></h3>
+      An object detector retrained to control two arms: 74% success over 500 sim episodes with 13.5M parameters.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/huggingface/lerobot/pulls?q=author%3Apgeedh"><img src="assets/previews/lerobot.webp" width="100%" alt="Merged pull requests to Hugging Face LeRobot"/></a>
+      <h3><a href="https://github.com/huggingface/lerobot/pulls?q=author%3Apgeedh">LeRobot</a> &nbsp;<a href="https://github.com/huggingface"><img src="https://img.shields.io/badge/_-8A6D00?style=flat-square&logo=huggingface&logoColor=white" height="20" alt="Hugging Face" title="Hugging Face"/></a> <a href="https://github.com/pytorch/pytorch"><img src="https://img.shields.io/badge/_-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" height="20" alt="PyTorch" title="PyTorch"/></a></h3>
+      Two evaluation-pipeline fixes merged (<a href="https://github.com/huggingface/lerobot/pull/4538">#4538</a>, <a href="https://github.com/huggingface/lerobot/pull/5736">#5736</a>); provenance metadata in review.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pgeedh/WorldLab-RoboticsExamples"><img src="assets/previews/worldlab.webp" width="100%" alt="Generated 3D worlds: warehouse, factory, greenhouse and kitchens"/></a>
+      <h3><a href="https://github.com/pgeedh/WorldLab-RoboticsExamples">WorldLab</a> &nbsp;<a href="https://github.com/mrdoob/three.js"><img src="https://img.shields.io/badge/_-000000?style=flat-square&logo=threedotjs&logoColor=white" height="20" alt="3D web viewer" title="3D web viewer"/></a> <a href="https://github.com/AMD"><img src="https://img.shields.io/badge/_-ED1C24?style=flat-square&logo=amd&logoColor=white" height="20" alt="AMD GPUs" title="AMD GPUs"/></a></h3>
+      Text-generated 3D scenes for robot simulation in MuJoCo. <a href="https://pgeedh.github.io/WorldLab-RoboticsExamples/viewer/">Explore in 3D</a>.
     </td>
   </tr>
 </table>
@@ -65,14 +73,26 @@ No hype: real deployments, real failures, and what I learned fixing them.
 <summary><b>More projects</b></summary>
 <br/>
 
-| Project | What it does |
-|---|---|
-| [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops |
-| [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper, adapted to other robot arms (Robotiq Hand-E, OpenArm) |
-| [**WorldLab Robotics Examples**](https://github.com/pgeedh/WorldLab-RoboticsExamples) | Photorealistic digital-twin environments for robot training, generated with World Labs |
-| [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions |
-| [**mujoco-playground**](https://github.com/pgeedh/mujoco-playground) | Play three robots in the browser: G1 humanoid, bimanual Franka stacking and a Husky on Mars, scored like a benchmark |
-| [**UPenn Robotics Specialization**](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) | Aerial robotics, perception, estimation, planning and mobility coursework |
+| Project | What it does | Links |
+|---|---|---|
+| [**Awesome-UMI**](https://github.com/pgeedh/Awesome-Umi) | A free, open collection of UMI grippers, gloves and wearables, with their datasets and code | [Code](https://github.com/pgeedh/Awesome-Umi) · [Site](https://awesome-umi.vercel.app) |
+| [**Open-ENPIRE-Gripper**](https://github.com/pgeedh/Open-ENPIRE-Gripper) | Open design of NVIDIA's ENPIRE compliant gripper for other robot arms (Robotiq Hand-E, OpenArm) | [Code](https://github.com/pgeedh/Open-ENPIRE-Gripper) |
+| [**GemmaSense**](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) | Hybrid edge-cloud vision-language system: on-device PaliGemma 2 escalating to Gemini when confidence drops | [Code](https://github.com/pgeedh/Gemma-Sense-Contextual_Model) |
+| [**Reachy-Mini · Gemini + PersonaPlex**](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) | An empathetic desktop robot with Gemini vision, voice wake-words and 15+ physical expressions | [Code](https://github.com/pgeedh/Reachy-Mini-Gemini-PersonaPlex-Edition) |
+| [**mujoco-playground**](https://github.com/pgeedh/mujoco-playground) | Play three robots in the browser: G1 humanoid, bimanual Franka stacking and a Husky on Mars, scored like a benchmark | [Code](https://github.com/pgeedh/mujoco-playground) · [Play](https://mujoco-playground-alpha.vercel.app) |
+| [**UPenn Robotics Specialization**](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) | Aerial robotics, perception, estimation, planning and mobility coursework | [Code](https://github.com/pgeedh/RoboticsSpecialization-UPenn-AerialRobotics) |
+
+</details>
+
+<details>
+<summary><b>Quick facts</b></summary>
+<br/>
+
+**Who is Pruthvi Geedh?** A robotics and physical AI engineer based in London, leading solutions engineering at Neuracore and founder of the ARTHÉ open-source robotics community.
+
+**What does Pruthvi work on?** Sim-to-real transfer, vision-language-action (VLA) models, world models, imitation learning, robot perception, SLAM and navigation.
+
+**Background:** MSc Robotics, University of Bristol. BE Mechanical Engineering, University of Mumbai. Previously at the RCA Robotics Laboratory and Bristol Robotics Laboratory.
 
 </details>
 
@@ -81,6 +101,6 @@ No hype: real deployments, real failures, and what I learned fixing them.
 Research collaboration, talks and partnerships, or a mentoring call.
 
 <div align="center">
-  <a href="https://topmate.io/pruthvi_geedh/1217335?utm_source=public_profile&utm_campaign=pruthvi_geedh"><img src="https://img.shields.io/badge/BOOK_A_CALL-0A0A0A?style=for-the-badge&logo=googlemeet&logoColor=white" height="38" alt="Book a call"/></a>
+  <a href="https://topmate.io/pruthvi_geedh/2411841"><img src="https://img.shields.io/badge/BOOK_A_CALL-0A0A0A?style=for-the-badge&logo=googlemeet&logoColor=white" height="38" alt="Book a call"/></a>
   <a href="mailto:geedhpruthvi@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" height="38" alt="Email me"/></a>
 </div>
